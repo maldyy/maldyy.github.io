@@ -1,0 +1,34 @@
+---
+title: "Project title"
+category: "Mechanical design"
+context: "Academic"
+summary: "One concise sentence describing the project."
+order: 7
+year: null
+tools: []
+skills: []
+contribution: "Describe your individual responsibilities."
+thumbnail: /assets/images/thumbnails/generic.svg
+gallery: []
+# To add gallery images, replace gallery: [] with:
+# gallery:
+#   - src: /assets/images/my-project/photo.jpg
+#     alt: "Describe the visible content"
+#     caption: "Explain what the image shows"
+---
+
+## Overview
+
+Describe the project and context.
+
+## Objective and scope
+
+Explain the problem, requirements and constraints.
+
+## Technical approach
+
+Describe design decisions, tools, iterations and validation.
+
+## Outcome
+
+Describe actual results, measured improvements and limitations.
