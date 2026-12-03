@@ -12,3 +12,6 @@ defaults:
       type: projects
     values:
       layout: project
+
+# Enable when the project collection grows.
+project_filters: false

@@ -20,3 +20,10 @@
 #projects .filter-options button{padding:5px 10px;}
 #project-count{margin:8px 0 0;}
 @media(max-width:600px){.portfolio-banner{min-height:0;background-image:linear-gradient(90deg,rgba(16,24,32,.96),rgba(16,24,32,.78)),url('../images/hero/kumiko-header.webp');}.banner-content{padding:20px;}.banner-tagline{font-size:14px;}.portfolio-banner + #projects{padding-top:22px;}#projects .filter-group{display:block;}#projects .filter-group > .eyebrow{margin:0 0 6px;}#projects > h2{font-size:26px;}}
+
+/* Homepage-only continuous photo background; cards retain solid surfaces. */
+.homepage-content{background-color:var(--bg);background-image:linear-gradient(90deg,rgba(16,24,32,.98) 0%,rgba(16,24,32,.94) 43%,rgba(16,24,32,.68) 70%,rgba(16,24,32,.28) 100%),linear-gradient(180deg,transparent 0%,rgba(16,24,32,.12) 45%,rgba(16,24,32,.45) 100%),url('../images/hero/kumiko-homepage.webp');background-size:cover;background-position:center top;background-repeat:no-repeat;border-radius:6px;}
+.homepage-content .portfolio-banner{background:rgba(16,24,32,.16);}
+.homepage-content #projects{padding:24px 0 48px;}
+.homepage-content #projects > h2{margin:0 0 18px;}
+@media(max-width:600px){.homepage-content{background-image:linear-gradient(90deg,rgba(16,24,32,.96),rgba(16,24,32,.78)),url('../images/hero/kumiko-homepage.webp');background-position:center top;}.homepage-content #projects{padding-top:22px;}}

@@ -2,6 +2,7 @@
 layout: default
 title: Home
 ---
+<div class="homepage-content">
 <section class="portfolio-banner" aria-labelledby="portfolio-name">
   <div class="banner-content">
     <p class="eyebrow">ENGINEERING &amp; DESIGN PORTFOLIO</p>
@@ -10,7 +11,9 @@ title: Home
     <p class="banner-location">Montréal, Canada</p>
   </div>
 </section>
-<section id="projects"><p class="eyebrow">PORTFOLIO / 01</p><h2>Selected projects</h2>
+<section id="projects"><h2>Selected projects</h2>
 {% assign projects = site.projects | sort: 'order' %}
-<div class="filters" hidden><div class="filter-group"><p class="eyebrow" id="discipline-label">Discipline</p><div class="filter-options" role="group" aria-labelledby="discipline-label"><button type="button" data-filter="category" data-value="all" aria-pressed="true">All disciplines</button>{% assign categories = projects | map: 'category' | uniq | sort %}{% for category in categories %}<button type="button" data-filter="category" data-value="{{ category | escape }}" aria-pressed="false">{{ category | escape }}</button>{% endfor %}</div></div><div class="filter-group"><p class="eyebrow" id="context-label">Context</p><div class="filter-options" role="group" aria-labelledby="context-label"><button type="button" data-filter="context" data-value="all" aria-pressed="true">All contexts</button>{% assign contexts = projects | map: 'context' | uniq | sort %}{% for context in contexts %}<button type="button" data-filter="context" data-value="{{ context | escape }}" aria-pressed="false">{{ context | escape }}</button>{% endfor %}</div></div><p id="project-count" role="status"></p></div>
-<div class="cards">{% for project in projects %}<a class="card" data-category="{{ project.category | escape }}" data-context="{{ project.context | escape }}" href="{{ project.url | relative_url }}"><div class="plate"><span>{{ project.order | prepend: '0' | slice: -2, 2 }}</span><img src="{{ project.thumbnail | default: '/assets/images/thumbnails/generic.svg' | relative_url }}" alt="" width="320" height="150" loading="lazy"></div><div class="cardbody"><p class="eyebrow">{{ project.category }} · {{ project.context }}</p><h3>{{ project.title }}</h3><p>{{ project.summary }}</p><span>View project ↗</span></div></a>{% endfor %}</div><p id="no-projects" hidden>No projects match these filters. Choose another discipline or context.</p></section>
+{% if site.project_filters %}{% include project-filters.html %}{% endif %}
+<div class="cards">{% for project in projects %}<a class="card" data-category="{{ project.category | escape }}" data-context="{{ project.context | escape }}" href="{{ project.url | relative_url }}"><div class="plate"><span>{{ project.order | prepend: '0' | slice: -2, 2 }}</span><img src="{{ project.thumbnail | default: '/assets/images/thumbnails/generic.svg' | relative_url }}" alt="" width="320" height="150" loading="lazy"></div><div class="cardbody"><p class="eyebrow">{{ project.category }} · {{ project.context }}</p><h3>{{ project.title }}</h3><p>{{ project.summary }}</p><span>View project ↗</span></div></a>{% endfor %}</div></section>
+
+</div>
