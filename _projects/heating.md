@@ -16,11 +16,12 @@ skills:
 - Sheet metal
 - DFMA
 - Production implementation
-contribution: Designed nearly all manufactured components and supported prototyping,
-  certification, documentation and production training.
+contribution: Designed nearly all manufactured components and supported prototyping, certification, documentation and production training.
 thumbnail: /assets/images/thumbnails/heating.svg
 thumbnail_note: Conceptual technical illustration — not an original project drawing.
 gallery: []
+lang: en
+alternate_url: /fr/projects/heating/
 ---
 
 ## Overview

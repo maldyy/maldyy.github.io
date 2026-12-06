@@ -2,7 +2,11 @@
 layout: default
 title: Resume
 permalink: /resume/
+lang: en
+alternate_url: /fr/resume/
+photo_page: true
 ---
+
 # Resume
 
 ## Selected technical experience

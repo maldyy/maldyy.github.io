@@ -1,5 +1,8 @@
 ---
 title: "Project title"
+lang: en
+alternate_url: /fr/projects/your-slug/
+# French counterpart: lang: fr; alternate_url: /projects/your-slug/
 category: "Mechanical design"
 context: "Academic"
 summary: "One concise sentence describing the project."

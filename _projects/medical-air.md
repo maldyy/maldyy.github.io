@@ -13,11 +13,12 @@ skills:
 - Assembly modelling
 - Technical drafting
 - BOM development
-contribution: MSU Design Technician; CAD assemblies and documentation using existing
-  component designs.
+contribution: MSU Design Technician; CAD assemblies and documentation using existing component designs.
 thumbnail: /assets/images/thumbnails/medical-air.svg
 thumbnail_note: Conceptual technical illustration — not an original project drawing.
 gallery: []
+lang: en
+alternate_url: /fr/projects/medical-air/
 ---
 
 ## Overview

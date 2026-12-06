@@ -1,0 +1,15 @@
+{% assign lang = page.lang | default: 'en' %}{% assign ui = site.data.ui[lang] %}
+<div class="homepage-content">
+<section class="portfolio-banner" aria-labelledby="portfolio-name">
+  <div class="banner-content">
+    <p class="eyebrow">{{ ui.portfolio | escape }}</p>
+    <h1 id="portfolio-name">Philip Maldonado</h1>
+    <p class="banner-location">Montréal, Canada</p>
+  </div>
+</section>
+<section id="projects"><h2>{{ ui.selected }}</h2>
+{% if lang == 'fr' %}{% assign projects = site.projects_fr | sort: 'order' %}{% else %}{% assign projects = site.projects | sort: 'order' %}{% endif %}
+{% if site.project_filters %}{% include project-filters.html %}{% endif %}
+<div class="cards">{% for project in projects %}<a class="card" data-category="{{ project.category | escape }}" data-context="{{ project.context | escape }}" href="{{ project.url | relative_url }}"><div class="plate icon-plate"><span>{{ project.order | prepend: '0' | slice: -2, 2 }}</span><img src="{{ project.card_icon | default: '/assets/images/icons/manifold.svg' | relative_url }}" alt="" width="48" height="48" loading="lazy"></div><div class="cardbody"><p class="card-context">{% if project.context == ui.personal %}{{ ui.personal }}{% else %}{{ project.organization | default: project.context | escape }}{% endif %}{% if project.card_year %} · {{ project.card_year }}{% elsif project.context != ui.personal or project.title contains 'NHL Atlas' %}{% if project.year %} · {{ project.year | escape }}{% endif %}{% endif %}</p><h3>{{ project.title }}</h3></div></a>{% endfor %}</div></section>
+
+</div>

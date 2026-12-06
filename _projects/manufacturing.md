@@ -16,11 +16,12 @@ skills:
 - DFMA
 - CNC programming
 - Operator training
-contribution: Component redesign, programming, prototype fabrication, testing and
-  production worker instruction.
+contribution: Component redesign, programming, prototype fabrication, testing and production worker instruction.
 thumbnail: /assets/images/thumbnails/manufacturing.svg
 thumbnail_note: Conceptual technical illustration — not an original project drawing.
 gallery: []
+lang: en
+alternate_url: /fr/projects/manufacturing/
 ---
 
 ## Challenge

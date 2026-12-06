@@ -14,11 +14,12 @@ skills:
 - DFMA
 - Cost analysis
 - Component consolidation
-contribution: Cartridge redesign, CAD development and comparative manufacturing cost
-  analysis.
+contribution: Cartridge redesign, CAD development and comparative manufacturing cost analysis.
 thumbnail: /assets/images/thumbnails/manifold.svg
 thumbnail_note: Conceptual technical illustration — not an original project drawing.
 gallery: []
+lang: en
+alternate_url: /fr/projects/manifold/
 ---
 
 ## Overview

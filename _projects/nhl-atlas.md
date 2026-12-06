@@ -18,11 +18,9 @@ skills:
 - UI/UX
 - API integration
 - Functional testing
-contribution: Application concept, design direction, AI-assisted development, feature
-  prioritization and device testing.
+contribution: Application concept, design direction, AI-assisted development, feature prioritization and device testing.
 thumbnail: /assets/images/projects/atlas-0.webp
-thumbnail_note: Application screenshot — development build; third-party branding and
-  map attribution retained.
+thumbnail_note: Application screenshot — development build; third-party branding and map attribution retained.
 gallery:
 - src: /assets/images/projects/atlas-0.webp
   alt: League map with division rankings
@@ -45,6 +43,8 @@ gallery:
 - src: /assets/images/projects/atlas-6.webp
   alt: Directional matchup visualization
   caption: Directional matchup visualization
+lang: en
+alternate_url: /fr/projects/nhl-atlas/
 ---
 
 ## Overview

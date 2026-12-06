@@ -28,6 +28,8 @@ gallery:
 - src: /assets/images/projects/calculator-profile.webp
   alt: Low-angle product visualization
   caption: Low-angle product visualization
+lang: en
+alternate_url: /fr/projects/industrial-design/
 ---
 
 A weekend concept exercise in product styling, CAD modelling and material visualization, not a functional electronic prototype.

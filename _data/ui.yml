@@ -1,0 +1,57 @@
+en:
+  projects: Projects
+  about: About
+  resume: Resume
+  contact: Contact
+  portfolio: ENGINEERING & DESIGN PORTFOLIO
+  selected: Selected projects
+  all: All projects
+  organization: Organization
+  year: Year / period
+  context: Context
+  tools: Tools
+  skills: Skills
+  contribution: Individual contribution
+  unknown: To be confirmed
+  undocumented: To be documented
+  illustration: Illustrative schematic · not an actual project drawing
+  gallery: Project gallery
+  prev: Previous project
+  next: Next project
+  project_nav: Project navigation
+  close: Close image
+  language: Language
+  personal: Personal
+  discipline: Discipline
+  all_disciplines: All disciplines
+  all_contexts: All contexts
+  empty: No projects match these filters. Choose another discipline or context.
+fr:
+  projects: Projets
+  about: À propos
+  resume: CV
+  contact: Contact
+  portfolio: PORTFOLIO DE CONCEPTION ET D’INGÉNIERIE
+  selected: Projets sélectionnés
+  all: Tous les projets
+  organization: Organisation
+  year: Année / période
+  context: Contexte
+  tools: Outils
+  skills: Compétences
+  contribution: Contribution individuelle
+  unknown: À confirmer
+  undocumented: À documenter
+  illustration: Schéma conceptuel · ne représente pas un dessin original du projet
+  gallery: Galerie du projet
+  prev: Projet précédent
+  next: Projet suivant
+  project_nav: Navigation entre les projets
+  close: Fermer l’image
+  language: Langue
+  personal: Personnel
+  discipline: Discipline
+  all_disciplines: Toutes les disciplines
+  all_contexts: Tous les contextes
+  empty: Aucun projet ne correspond à ces filtres. Choisissez une autre discipline
+    ou un autre contexte.

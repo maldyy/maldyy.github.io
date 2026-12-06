@@ -61,6 +61,8 @@ gallery:
 - src: /assets/images/projects/slab-table.webp
   alt: Natural wood slab table with hairpin legs
   caption: Natural wood slab table with hairpin legs
+lang: en
+alternate_url: /fr/projects/woodworking/
 ---
 
 ## Featured build — Kumiko lamp (2020)

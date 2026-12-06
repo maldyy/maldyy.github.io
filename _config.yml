@@ -6,12 +6,19 @@ collections:
   projects:
     output: true
     permalink: /projects/:name/
+  projects_fr:
+    output: true
+    permalink: /fr/projects/:name/
 defaults:
-  - scope:
-      path: ''
-      type: projects
-    values:
-      layout: project
-
-# Enable when the project collection grows.
+- scope:
+    path: ''
+    type: projects
+  values:
+    layout: project
+- scope:
+    path: ''
+    type: projects_fr
+  values:
+    layout: project
+    lang: fr
 project_filters: false

@@ -14,11 +14,12 @@ skills:
 - Sand casting
 - DFMA
 - Rapid prototyping
-contribution: Redesigned the geometry, developed prototypes and reviewed manufacturability
-  with the casting supplier.
+contribution: Redesigned the geometry, developed prototypes and reviewed manufacturability with the casting supplier.
 thumbnail: /assets/images/thumbnails/cnc-component.svg
 thumbnail_note: Conceptual technical illustration — not an original project drawing.
 gallery: []
+lang: en
+alternate_url: /fr/projects/cnc-component/
 ---
 
 ## Overview

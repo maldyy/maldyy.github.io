@@ -1,15 +1,26 @@
-# Engineering & Design Portfolio — v0.3.1
+# Engineering & Design Portfolio — v0.4.0
 
-Jekyll / GitHub Pages. Based on v0.2.0 refined. Existing six project URLs and top-level navigation preserved. Ten projects, original personal imagery, conceptual professional thumbnails, expanded case studies, About and Resume updates. No added dependencies.
+Bilingual Jekyll portfolio for GitHub Pages. English remains at the existing URLs; Canadian French lives under `/fr/`. The two languages share layouts, assets and the Electric Yellow (#FFE500) accent. Project filters remain disabled.
 
 ## Deploy
-Extract the ZIP and upload its contents to the existing repository root, preserving folders and replacing matching files. Commit to main. Check GitHub Actions and complete TESTING.md. Do not upload this ZIP itself. Revert the release commit if necessary.
+Extract the ZIP and upload its contents (including underscore-prefixed directories) to the root of the existing GitHub repository. Replace matching files. Keep the existing GitHub Pages branch settings. Check Actions, then complete TESTING.md. No external translation service or plugin is required.
 
-## Add projects
-Copy `_templates/project.md` into `_projects/`, assign a unique order and filename, edit front matter and Markdown. Use approved images and descriptive gallery captions. Filters remain disabled (`project_filters: false` in `_config.yml`).
+## Content maintenance
+- `_projects/`: English project Markdown; `_projects_fr/`: French counterparts, with matching filenames and order values.
+- `index.html` and `fr/index.html` use `_includes/homepage.html`.
+- English About, Resume and Contact are at the repository root; French versions are in `fr/`.
+- `_data/ui.yml` contains shared translated interface labels.
+- `assets/` contains shared icons, photos, CSS and JavaScript.
+- Add a project by copying `_templates/project.md` into each collection; use the same slug and unique order, set `lang` and reciprocal `alternate_url` (English `/fr/projects/slug/`, French `/projects/slug/`). Translate text, metadata and gallery captions, but reuse asset paths. Keep `visual_project` and `hide_summary` settings consistent across languages.
 
-## Publication review
-No original employer documents, supplier pricing, or CAD screenshots included. Professional illustrations are conceptual. Percentage savings are projected. Review employer/client permissions for project descriptions and metrics, permission for theatre imagery, and third-party NHL/map imagery terms before public deployment. Performance screenshots retain map attribution. No app-store release is claimed. Resume PDFs and translations are deferred.
+## Language behavior
+EN/FR links open the equivalent page without JavaScript. Navigation remains in the active language. An explicit selection is remembered in local storage when available; a subsequent direct visit to the bare root can reopen French if selected. Explicit deep links, anchors and browser history are not redirected. If storage is unavailable, language URLs still work. Embedded screenshots are unchanged and may contain English.
 
-## v0.3.1
-Based on approved v0.3.0. All homepage cards use simple outline icons; project detail images are unchanged. Personal projects lead, with professional projects grouped by company. Woodworking, industrial design and theatre use a lighter image-led layout; NHL Atlas and professional case studies retain technical content. White body text and captions; steel-blue accents retained. All metadata remains in front matter.
+## Release notes
+- Ten French case studies and four French top-level pages.
+- Localized metadata, navigation, gallery captions and controls.
+- Yellow accent on shared CSS and SVG assets; white text and dark blue backgrounds retained.
+- Existing English project URLs, order, personal visual layouts and gallery images preserved.
+- Downloadable resumes, background refinements and SEO audit remain deferred.
+
+Static checks completed; GitHub Pages production build and browser checks are pending. French copy should be reviewed by the portfolio owner before final approval.

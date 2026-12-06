@@ -11,7 +11,7 @@
         if (!card.hidden) count++;
       });
       buttons.forEach(button => button.setAttribute('aria-pressed', String(state[button.dataset.filter] === button.dataset.value)));
-      document.querySelector('#project-count').textContent = `${count} of ${cards.length} projects`;
+      document.querySelector('#project-count').textContent = document.documentElement.lang === 'fr' ? `${count} projet(s) sur ${cards.length}` : `${count} of ${cards.length} projects`;
       document.querySelector('#no-projects').hidden = count !== 0;
     };
     buttons.forEach(button => button.addEventListener('click', () => { state[button.dataset.filter] = button.dataset.value; update(); }));
@@ -33,4 +33,16 @@
     dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
     dialog.addEventListener('close', () => { if (opener) opener.focus(); });
   }
+})();
+
+// Remember an explicit language choice. Explicit page URLs remain authoritative.
+(() => {
+  const key = 'portfolio-language';
+  try {
+    document.querySelectorAll('[data-language]').forEach(link => link.addEventListener('click', () => localStorage.setItem(key, link.dataset.language)));
+    const nav = performance.getEntriesByType('navigation')[0];
+    if (location.pathname === '/' && !location.hash && !document.referrer && nav?.type === 'navigate' && localStorage.getItem(key) === 'fr') {
+      location.replace('/fr/');
+    }
+  } catch (_) { /* Language links still work without storage. */ }
 })();

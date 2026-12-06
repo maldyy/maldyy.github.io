@@ -15,11 +15,12 @@ skills:
 - Equipment specification
 - System integration
 - Cost estimation
-contribution: Audio system design, equipment selection, BOMs, estimates, construction
-  documentation and LED installation support.
+contribution: Audio system design, equipment selection, BOMs, estimates, construction documentation and LED installation support.
 thumbnail: /assets/images/thumbnails/av-systems.svg
 thumbnail_note: Conceptual technical illustration — not an original project drawing.
 gallery: []
+lang: en
+alternate_url: /fr/projects/av-systems/
 ---
 
 ## Overview
