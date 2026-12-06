@@ -1,21 +1,14 @@
-# v0.3.0 acceptance tests
+# v0.3.1 regression tests
+1. GitHub Pages deployment succeeds; footer displays v0.3.1.
+2. All ten cards display simple steel-blue outline icons on plain dark plates with sequential numbers, organization/context and title.
+3. Order: Woodworking, Industrial Design, NHL Atlas, Theatre, AV Systems, Manifold, CNC Pressure Foot, Heating, Manufacturing, Medical Gas.
+4. All ten project URLs open; previous/next navigation follows new order, including first/last boundaries.
+5. Woodworking hides subtitle and metadata; Kumiko note remains; gallery follows without separate descriptions for other builds.
+6. Industrial Design and Theatre hide metadata and use shorter text; original hero images and galleries remain.
+7. NHL Atlas and all six professional project narratives and metadata remain unchanged; seven Atlas screenshots remain.
+8. Body text, captions and footer are white; steel-blue labels and links remain readable.
+9. Hero images on visual pages and all gallery images enlarge, close with Escape/button and return focus; direct links work without JS.
+10. Homepage banner, background, disabled filters and top-level navigation remain unchanged; mobile has no horizontal overflow.
+11. Confirm previous publication review still applies; no additional original images or employer documents were added.
 
-1. GitHub Pages build succeeds.
-2. Homepage displays exactly ten cards, in order 1–10, with no filters.
-3. Compact banner and background remain consistent with v0.2.0 refined.
-4. All ten cards open the intended case study.
-5. Existing six project URLs continue working.
-6. Professional thumbnails are clearly illustrative.
-7. Personal photos and renders load and are correctly captioned.
-8. Every project displays organization, year, tools, skills and contributions.
-9. Gallery images enlarge, Escape and close button dismiss, focus returns to opener.
-10. Previous/next links follow homepage order; first/last boundaries work.
-11. Theatre gallery shows concept and completed set.
-12. NHL Atlas gallery contains seven screenshots, with map attribution visible when enlarged.
-13. About, Resume, Contact, PM logo and All projects links work.
-14. Resume lists Six Sigma White Belt; footer shows v0.3.0.
-15. Mobile layout has no horizontal overflow; images and navigation work.
-16. With JavaScript disabled, cards and direct image links still work.
-17. Review public-sharing permissions and confirm no proprietary documents or internal pricing are published.
-
-Static validation performed: YAML/front matter, ten unique orders, asset references, SVG parsing, image decoding and JavaScript syntax. Jekyll build and browser acceptance testing remain pending.
+Static validation: front matter, unique order, asset paths, SVG parsing, preserved project data, JavaScript syntax, archive integrity. Jekyll deployment and browser tests pending.

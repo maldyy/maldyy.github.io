@@ -1,6 +1,8 @@
 ---
 title: Industrial Design & Product Visualization
-order: 8
+order: 2
+visual_project: true
+card_icon: /assets/images/icons/industrial-design.svg
 organization: Independent
 year: Not specified
 category: Industrial design
@@ -28,11 +30,4 @@ gallery:
   caption: Low-angle product visualization
 ---
 
-## Overview
-A self-directed weekend project exploring the visual design of a scientific calculator.
-
-## Modelling and visualization
-I modelled the enclosure, keypad, display and decorative details in SolidWorks. KeyShot renderings explore contrasting materials, surface textures, lighting and camera perspectives.
-
-## Scope
-A visual concept exercise, not a functional electronic prototype or commercial product.
+A weekend concept exercise in product styling, CAD modelling and material visualization, not a functional electronic prototype.

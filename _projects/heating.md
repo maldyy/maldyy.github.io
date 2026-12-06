@@ -1,6 +1,7 @@
 ---
 title: Agricultural Heating System Development
-order: 2
+order: 8
+card_icon: /assets/images/icons/heating.svg
 organization: Superior Radiant Products
 year: 2018–2019
 category: Product development

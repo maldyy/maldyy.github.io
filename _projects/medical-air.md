@@ -1,6 +1,7 @@
 ---
 title: Medical Gas Systems & Technical Documentation
-order: 9
+order: 10
+card_icon: /assets/images/icons/medical-air.svg
 organization: Class 1 Inc.
 year: 2020–2021
 category: Mechanical CAD

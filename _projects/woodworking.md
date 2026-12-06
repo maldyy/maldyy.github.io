@@ -1,6 +1,9 @@
 ---
 title: Woodworking & Furniture Design
-order: 7
+order: 1
+visual_project: true
+hide_summary: true
+card_icon: /assets/images/icons/woodworking.svg
 organization: Independent
 year: 2020 (lamp); other dates not specified
 category: Design and fabrication
@@ -61,16 +64,4 @@ gallery:
 ---
 
 ## Featured build — Kumiko lamp (2020)
-A Japanese-inspired lamp made primarily from birch. I modelled the overall proportions in CAD and spent over 60 hours handcrafting the lattice, using custom jigs for repeatable dimensions and angles. The lattice interlocks without glue or fasteners; the base uses glued joinery. Internal illumination highlights the geometry.
-
-## Mug display cabinet
-A custom routing jig allowed consistent reproduction of the arched side openings.
-
-## Repurposed motocross stand
-I made a hexagonal timber tabletop, routed decorative inlays, filled them with epoxy resin, sanded the surface and chamfered the edges. The existing metal stand was reused as the base.
-
-## Insulated doghouse
-A raised outdoor enclosure with a hinged roof for access, foam board insulation and spray foam sealing.
-
-## Natural wood slab table
-A simple timber cross-section paired with metal hairpin legs.
+A Japanese-inspired birch lamp, planned in CAD and handcrafted over 60 hours using custom jigs. The lattice interlocks without glue or fasteners; the base uses glued joinery.

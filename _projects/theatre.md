@@ -1,6 +1,8 @@
 ---
 title: Theatrical Set Design & Construction
-order: 6
+order: 4
+visual_project: true
+card_icon: /assets/images/icons/theatre.svg
 organization: McMaster University
 year: '2019'
 category: Spatial design
@@ -27,11 +29,5 @@ gallery:
   caption: Completed stage set
 ---
 
-## Overview
-As Head of Set Design for the university musical theatre club’s production of *Company*, I led design and construction over approximately three to four months.
-
-## Concept to construction
-I modelled the overall set in SolidWorks, establishing spatial arrangements for elevated platforms, stairs, railings, scenery and furniture elements. I planned materials, procurement and construction scheduling within the allocated budget and indoor theatre safety requirements.
-
-## Outcome
-The team fabricated and assembled the full-scale set for the production. The gallery compares the digital concept with the completed construction. This project does not claim formal structural engineering or certification.
+## From concept to construction
+As Head of Set Design for McMaster University’s 2019 production of *Company*, I modelled the set in SolidWorks and led a team of three to four over approximately three to four months. I managed budgeting, procurement and scheduling within theatre safety requirements. The gallery compares the concept with the completed set.

@@ -1,6 +1,7 @@
 ---
 title: CNC Router Pressure Foot Redesign
-order: 4
+order: 7
+card_icon: /assets/images/icons/cnc-component.svg
 organization: AXYZ
 year: '2015'
 category: Mechanical design

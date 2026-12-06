@@ -1,6 +1,7 @@
 ---
 title: Manufacturing Optimization & CNC Implementation
-order: 5
+order: 9
+card_icon: /assets/images/icons/manufacturing.svg
 organization: Superior Radiant Products
 year: '2018'
 category: Process improvement

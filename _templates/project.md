@@ -10,6 +10,10 @@ tools: []
 skills: []
 contribution: "Describe your individual responsibilities."
 thumbnail: /assets/images/thumbnails/generic.svg
+card_icon: /assets/images/icons/manifold.svg
+visual_project: false
+# Set visual_project: true to hide metadata and emphasize photography.
+# Optional: hide_summary: true
 gallery: []
 # To add gallery images, replace gallery: [] with:
 # gallery:

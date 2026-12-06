@@ -1,6 +1,7 @@
 ---
 title: Auto Manifold Cartridge Redesign
-order: 1
+order: 6
+card_icon: /assets/images/icons/manifold.svg
 organization: AXYZ
 year: '2015'
 category: Mechanical design

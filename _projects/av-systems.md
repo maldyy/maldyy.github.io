@@ -1,6 +1,7 @@
 ---
 title: Audiovisual Systems Design & Integration
-order: 3
+order: 5
+card_icon: /assets/images/icons/av-systems.svg
 organization: Stingray Business
 year: '2026'
 category: Systems design
