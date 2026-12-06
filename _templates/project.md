@@ -3,7 +3,8 @@ title: "Project title"
 category: "Mechanical design"
 context: "Academic"
 summary: "One concise sentence describing the project."
-order: 7
+order: 11
+organization: "Independent"
 year: null
 tools: []
 skills: []

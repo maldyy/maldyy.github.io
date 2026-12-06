@@ -1,36 +1,35 @@
 ---
-title: Agricultural Heating Equipment
+title: Agricultural Heating System Development
+order: 2
+organization: Superior Radiant Products
+year: 2018–2019
 category: Product development
 context: Professional
-summary: Mechanical design and manufacturing development.
-order: 3
-year: null
+summary: Reverse engineering and industrialization of a forced-air agricultural heater.
 tools:
 - SolidWorks
 - AutoCAD
+- CNC press brake programming
 skills:
-- Mechanical design
-- Product development
-contribution: Contributed to heating equipment development.
+- Reverse engineering
+- Sheet metal
+- DFMA
+- Production implementation
+contribution: Designed nearly all manufactured components and supported prototyping,
+  certification, documentation and production training.
 thumbnail: /assets/images/thumbnails/heating.svg
-gallery:
-- src: /assets/images/thumbnails/heating.svg
-  alt: Conceptual illustration for Agricultural Heating Equipment
-  caption: Illustrative schematic — not an actual project drawing or photograph.
+thumbnail_note: Conceptual technical illustration — not an original project drawing.
+gallery: []
 ---
 
 ## Overview
+As a mechanical designer, I reverse-engineered an existing market product to develop a forced-air agricultural heating system for commercial manufacture at SRP.
 
-Contributed to heating equipment development using SolidWorks and AutoCAD.
+## Design and manufacturing
+I designed nearly all manufactured components, including the sheet-metal enclosure and combustion chamber. I modelled the existing cast-steel burner geometry in CAD rather than originating its geometry. Parts were adapted to in-house CNC laser cutting and press brake forming, including bending program preparation.
 
-## Objective and scope
-
-Support mechanical design and manufacturing development for agricultural heaters.
-
-## Technical approach
-
-Contributed to equipment development using SolidWorks and AutoCAD.
+## Validation and implementation
+I participated in prototype assembly, testing and product certification activities. I prepared manufacturing and assembly drawings, BOMs, manuals and production procedures, and instructed assembly personnel.
 
 ## Outcome
-
-Specific deliverables and performance results are pending documentation.
+The product entered commercial production. The project demonstrates full product development and industrialization rather than a quantified cost reduction. The period is based on available drawing dates.

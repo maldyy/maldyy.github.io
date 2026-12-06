@@ -1,35 +1,32 @@
 ---
-title: Manufacturing Optimization
+title: Manufacturing Optimization & CNC Implementation
+order: 5
+organization: Superior Radiant Products
+year: '2018'
 category: Process improvement
 context: Professional
-summary: Component redesign for in-house CNC equipment.
-order: 4
-year: null
+summary: Redesign of existing components for expanded in-house CNC sheet-metal production.
 tools:
-- CNC sheet-metal equipment
+- SolidWorks
+- AutoCAD
+- CNC press brake
 skills:
-- Process improvement
-- Design for manufacture
-contribution: Redesigned multi-part components as simpler bent sheet-metal parts.
+- Insourcing
+- DFMA
+- CNC programming
+- Operator training
+contribution: Component redesign, programming, prototype fabrication, testing and
+  production worker instruction.
 thumbnail: /assets/images/thumbnails/manufacturing.svg
-gallery:
-- src: /assets/images/thumbnails/manufacturing.svg
-  alt: Conceptual illustration for Manufacturing Optimization
-  caption: Illustrative schematic — not an actual project drawing or photograph.
+thumbnail_note: Conceptual technical illustration — not an original project drawing.
+gallery: []
 ---
 
-## Overview
+## Challenge
+Some sheet-metal components were externally sourced while smaller parts were bent manually in-house. A new CNC press brake provided an opportunity to simplify designs and bring selected work in-house.
 
-Redesigned multi-part components into simpler bent sheet-metal parts to improve assembly efficiency.
+## Approach
+I redesigned existing components for CNC fabrication, replacing welded or fastened pieces with single formed parts where feasible. I prepared CAD models, drawings and bending programs, received equipment operating training, and used the press brake for prototype fabrication and testing.
 
-## Objective and scope
-
-Improve assembly efficiency using in-house CNC equipment.
-
-## Technical approach
-
-Replaced multi-part geometries with simpler bent sheet-metal designs.
-
-## Outcome
-
-The redesign targeted improved assembly efficiency; measured savings are not yet documented.
+## Implementation and outcome
+I instructed production workers on equipment operation and supported implementation. Manufacturing and assembly efficiency improved, and reliance on external fabrication decreased for selected components. Exact quantities and savings are not documented.

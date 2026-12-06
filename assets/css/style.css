@@ -40,3 +40,6 @@
 .content-page-panel h1:first-child{margin-top:0;}
 .main-photo-page a{color:var(--accent);}
 @media(max-width:600px){.portfolio-banner{background-position:72% center;}.homepage-content{background-position:72% top;}.homepage-content .portfolio-banner{background-image:linear-gradient(90deg,rgba(16,24,32,.95),rgba(16,24,32,.74));}.content-page-shell{background-image:linear-gradient(90deg,rgba(16,24,32,.96),rgba(16,24,32,.78)),url('../images/hero/kumiko-homepage.webp');background-position:70% top;padding:20px 0 26px;min-height:0;}.content-page-panel{margin:0 20px;padding:22px 20px;}}
+
+/* v0.3.0 content imagery */
+.card .photo-plate img{object-fit:cover;object-position:center 45%;min-height:0}.card .photo-plate span{z-index:1;background:#101820d9;padding:4px 7px;border-radius:3px;color:#8fc5e6}.gallery img{height:230px;aspect-ratio:auto;object-fit:contain}.case-study table{width:100%;border-collapse:collapse;font-size:.9rem}.case-study th,.case-study td{padding:9px;border-bottom:1px solid var(--line);text-align:left}.project-hero img{object-fit:contain;min-height:0}.case-study{overflow-wrap:anywhere}

@@ -5,4 +5,15 @@ permalink: /resume/
 ---
 # Resume
 
+## Selected technical experience
+
+- Mechanical design, CAD modelling and manufacturing documentation
+- Product development, DFMA and CNC fabrication
+- Audiovisual systems design, equipment selection and cost estimation
+- Technical documentation and production implementation
+
+## Certifications & professional development
+
+**Six Sigma White Belt** — Aveta Business Institute, September 24, 2015.
+
 English and French resume downloads will be added after review for public sharing.

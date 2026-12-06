@@ -1,38 +1,30 @@
 ---
-title: CNC Component Redesign
+title: CNC Router Pressure Foot Redesign
+order: 4
+organization: AXYZ
+year: '2015'
 category: Mechanical design
 context: Professional
-summary: Redesign of a CNC router dust-collection component.
-order: 1
-year: null
+summary: Conversion of a fabricated aluminum assembly into a single sand-cast body.
 tools:
+- SolidWorks
 - 3D printing
-- Sand casting
 skills:
-- Mechanical design
-- Prototyping
-- Design for manufacture
-contribution: Developed the single-piece concept, tested printed prototypes and supported
-  production implementation.
+- Sand casting
+- DFMA
+- Rapid prototyping
+contribution: Redesigned the geometry, developed prototypes and reviewed manufacturability
+  with the casting supplier.
 thumbnail: /assets/images/thumbnails/cnc-component.svg
-gallery:
-- src: /assets/images/thumbnails/cnc-component.svg
-  alt: Conceptual illustration for CNC Component Redesign
-  caption: Illustrative schematic — not an actual project drawing or photograph.
+thumbnail_note: Conceptual technical illustration — not an original project drawing.
+gallery: []
 ---
 
 ## Overview
-
-Developed a single-piece design suitable for sand casting, tested 3D-printed prototypes, and supported implementation in production.
-
-## Objective and scope
-
-Reduce assembly complexity in a CNC router dust-collection component.
+The original dust-collection pressure foot used stock aluminum parts and machined plate assembled with fasteners and epoxy.
 
 ## Technical approach
-
-Designed a single-piece geometry suitable for sand casting and tested 3D-printed prototypes.
+I developed a single-piece aluminum body for sand casting in SolidWorks, considering wall thickness, draft angles, integrated dust-extraction geometry and manufacturability. Physical prototypes were 3D-printed and drawings reviewed with the supplier.
 
 ## Outcome
-
-The design was implemented in production; quantified savings are not yet documented.
+The design was approved and implemented in production, significantly reducing assembly time. Exact cost and time savings are not available.

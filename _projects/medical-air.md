@@ -1,35 +1,32 @@
 ---
-title: Medical Air Equipment
-category: Mechanical systems
+title: Medical Gas Systems & Technical Documentation
+order: 9
+organization: Class 1 Inc.
+year: 2020–2021
+category: Mechanical CAD
 context: Professional
-summary: SolidWorks equipment and assembly modelling.
-order: 2
-year: null
+summary: Mechanical assemblies, BOMs and technical drawings for healthcare equipment.
 tools:
 - SolidWorks
 skills:
-- 3D modelling
 - Assembly modelling
-contribution: Modelled equipment assemblies and mechanical components.
+- Technical drafting
+- BOM development
+contribution: MSU Design Technician; CAD assemblies and documentation using existing
+  component designs.
 thumbnail: /assets/images/thumbnails/medical-air.svg
-gallery:
-- src: /assets/images/thumbnails/medical-air.svg
-  alt: Conceptual illustration for Medical Air Equipment
-  caption: Illustrative schematic — not an actual project drawing or photograph.
+thumbnail_note: Conceptual technical illustration — not an original project drawing.
+gallery: []
 ---
 
 ## Overview
+As an MSU Design Technician, I created mechanical CAD assemblies, bills of materials and technical documentation for medical gas equipment.
 
-Modelled equipment assemblies and mechanical components for medical air systems. This project does not represent piping network design.
+## Equipment portfolio
+- Oil-free scroll medical air systems and desiccant dryers.
+- Claw, lubricated and oilless rotary vane vacuum systems.
+- On-site oxygen generation systems.
+- Medical gas manifolds, pipeline equipment and headwall systems.
 
-## Objective and scope
-
-Develop equipment models for medical air systems; piping network design is outside this project scope.
-
-## Technical approach
-
-Created mechanical component and equipment assembly models in SolidWorks.
-
-## Outcome
-
-Equipment models were developed; further deliverables are not yet documented.
+## Contributions
+I produced assembly models, manufacturing drawings, BOMs and installation documentation. The work involved existing equipment configurations rather than original component design, component selection or regulatory validation.
