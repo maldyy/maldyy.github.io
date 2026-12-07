@@ -68,7 +68,7 @@
   background-image:
     linear-gradient(
       to bottom,
-      rgba(16, 24, 32, 0.90) 0%,
+      rgba(16, 24, 32, 1.00) 15%,
       rgba(16, 24, 32, 0.00) 100%
     ),
     url('../images/hero/kumiko-homepage.webp');
