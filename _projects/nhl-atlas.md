@@ -2,6 +2,8 @@
 title: NHL Atlas — Android Application Development
 order: 3
 card_icon: /assets/images/icons/nhl-atlas.svg
+card_photo: /assets/images/projects/atlas-1.webp
+card_photo_position: "center 52%"
 organization: Independent
 year: '2026'
 category: Software development

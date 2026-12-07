@@ -3,6 +3,8 @@ title: Design industriel et visualisation de produits
 order: 2
 visual_project: true
 card_icon: /assets/images/icons/industrial-design.svg
+card_photo: /assets/images/projects/calculator-overview.webp
+card_photo_position: "center 55%"
 organization: Indépendant
 year: Non précisée
 category: Design industriel

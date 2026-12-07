@@ -14,6 +14,9 @@ skills: []
 contribution: "Describe your individual responsibilities."
 thumbnail: /assets/images/thumbnails/generic.svg
 card_icon: /assets/images/icons/manifold.svg
+# Optional photo for the homepage card (use the same path in both languages):
+# card_photo: /assets/images/projects/your-photo.webp
+# card_photo_position: "center 50%"
 visual_project: false
 # Set visual_project: true to hide metadata and emphasize photography.
 # Optional: hide_summary: true

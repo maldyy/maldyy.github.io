@@ -22,11 +22,11 @@
 @media(max-width:600px){.portfolio-banner{min-height:0;background-image:linear-gradient(90deg,rgba(16,24,32,.96),rgba(16,24,32,.78)),url('../images/hero/kumiko-header.webp');}.banner-content{padding:20px;}.banner-tagline{font-size:14px;}.portfolio-banner + #projects{padding-top:22px;}#projects .filter-group{display:block;}#projects .filter-group > .eyebrow{margin:0 0 6px;}#projects > h2{font-size:26px;}}
 
 /* Homepage-only continuous photo background; cards retain solid surfaces. */
-.homepage-content{background-color:var(--bg);background-image:linear-gradient(90deg,rgba(16,24,32,.98) 0%,rgba(16,24,32,.94) 43%,rgba(16,24,32,.68) 70%,rgba(16,24,32,.28) 100%),linear-gradient(180deg,transparent 0%,rgba(16,24,32,.12) 45%,rgba(16,24,32,.45) 100%),url('../images/hero/kumiko-homepage.webp');background-size:cover;background-position:center top;background-repeat:no-repeat;border-radius:6px;}
+.homepage-content{background-color:var(--bg);background-image:url('../images/hero/kumiko-homepage.webp');background-size:cover;background-position:center top;background-repeat:no-repeat;border-radius:6px;}
 .homepage-content .portfolio-banner{background:rgba(16,24,32,.16);}
 .homepage-content #projects{padding:24px 0 48px;}
 .homepage-content #projects > h2{margin:0 0 18px;}
-@media(max-width:600px){.homepage-content{background-image:linear-gradient(90deg,rgba(16,24,32,.96),rgba(16,24,32,.78)),url('../images/hero/kumiko-homepage.webp');background-position:center top;}.homepage-content #projects{padding-top:22px;}}
+@media(max-width:600px){.homepage-content{background-position:center top;}.homepage-content #projects{padding-top:22px;}}
 
 
 /* v0.2.1 visual refinements */
@@ -62,3 +62,12 @@
 /* v0.4.0: compact language control, shared across both languages. */
 .site-links{align-items:center}.site-links .language-switch{display:inline-flex;gap:7px;align-items:center;white-space:nowrap;border-left:1px solid var(--line);padding-left:14px;font-size:13px;font-weight:700}.language-switch a{color:var(--ink)}.language-switch [aria-current=page]{color:var(--accent)}.language-switch [aria-hidden=true]{color:var(--ink);opacity:.65}.language-switch a:hover{color:var(--accent)}
 @media(max-width:600px){.site-links .language-switch{padding-left:8px;gap:5px}}
+
+/* v0.4.1 — unfiltered homepage photography; hero keeps its own gradient. */
+.card .icon-plate{isolation:isolate;overflow:hidden;}
+.card .icon-plate .card-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;}
+.card .icon-plate .card-number{z-index:2;}
+.card .icon-plate .card-icon-badge{position:relative;z-index:1;display:grid;place-items:center;}
+.card .icon-plate .card-icon{display:block;width:48px;height:48px;object-fit:contain;}
+.card .has-card-photo .card-number{display:grid;place-items:center;width:32px;height:32px;top:9px;left:10px;border-radius:50%;background:#14212c;}
+.card .has-card-photo .card-icon-badge{width:68px;height:68px;border-radius:50%;background:#14212c;}

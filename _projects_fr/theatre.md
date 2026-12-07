@@ -3,6 +3,8 @@ title: Conception et construction de décors de théâtre
 order: 4
 visual_project: true
 card_icon: /assets/images/icons/theatre.svg
+card_photo: /assets/images/projects/stage-built.webp
+card_photo_position: "center 60%"
 organization: Université McMaster
 year: '2019'
 category: Conception spatiale

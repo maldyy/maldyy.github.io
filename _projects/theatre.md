@@ -3,6 +3,8 @@ title: Theatrical Set Design & Construction
 order: 4
 visual_project: true
 card_icon: /assets/images/icons/theatre.svg
+card_photo: /assets/images/projects/stage-built.webp
+card_photo_position: "center 60%"
 organization: McMaster University
 year: '2019'
 category: Spatial design

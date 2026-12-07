@@ -18,7 +18,6 @@ photo_page: true
 
 ## Certifications et perfectionnement professionnel
 
-**Six Sigma White Belt (ceinture blanche)** — Aveta Business Institute, 24 septembre 2015.  
-**Avixa CTS - Certified Technology Specialist** - 2025.
+**Six Sigma White Belt (ceinture blanche)** — Aveta Business Institute, 24 septembre 2015.
 
-Les CV téléchargeables en français et en anglais sont disponibles sur demande.
+Les CV téléchargeables en français et en anglais seront ajoutés après examen en vue de leur diffusion publique.

@@ -4,6 +4,8 @@ order: 1
 visual_project: true
 hide_summary: true
 card_icon: /assets/images/icons/woodworking.svg
+card_photo: /assets/images/projects/lamp-front.webp
+card_photo_position: "center 45%"
 organization: Indépendant
 year: 2020 (lampe); autres dates non précisées
 category: Conception et fabrication
