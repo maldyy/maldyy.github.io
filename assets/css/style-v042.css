@@ -1,0 +1,86 @@
+:root{color-scheme:dark;--bg:#101820;--panel:#1b2833;--ink:#ffffff;--muted:#ffffff;--accent:#FFE500;--line:#344653}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,sans-serif}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}header{border-bottom:1px solid var(--line)}nav,main,footer{max-width:1120px;margin:auto;padding:24px 32px}nav{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}nav div{display:flex;gap:24px;flex-wrap:wrap}nav div a{color:var(--ink)}.brand{font-size:28px;font-weight:800;color:var(--ink)}span{color:var(--accent)}.hero{padding:75px 0 85px;border-bottom:1px solid var(--line)}h1,h2,h3{line-height:1.15;letter-spacing:-.035em}h1{font-size:clamp(44px,8vw,90px);margin:16px 0}h2{font-size:36px}h3{font-size:23px;margin:8px 0}.eyebrow{font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;text-transform:uppercase}.lead{font-size:clamp(19px,3vw,26px);color:var(--ink)}p{color:var(--muted)}.button{display:inline-block;padding:12px 20px;border:1px solid var(--accent);margin-top:16px;border-radius:4px}#projects{padding:55px 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:22px}.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;color:var(--ink)}.card:hover{border-color:var(--accent);text-decoration:none}.plate{height:150px;background:repeating-linear-gradient(0deg,transparent 0 19px,#ffffff08 20px),repeating-linear-gradient(90deg,#14212c 0 19px,#ffffff08 20px);position:relative;display:grid;place-items:center}.plate span{position:absolute;top:10px;left:14px;font:14px monospace}.plate svg{width:150px;color:#FFE500}.cardbody{padding:20px}.detail{max-width:780px;padding:35px 0 70px}.detail h1{font-size:clamp(36px,6vw,62px)}footer{border-top:1px solid var(--line);color:var(--muted);display:flex;gap:20px;flex-wrap:wrap}footer small{margin-left:auto}@media(max-width:600px){nav,main,footer{padding:20px}nav div{gap:14px}.hero{padding:40px 0 55px}}
+
+/* v0.2.0 — extensions to the original design system */
+[hidden]{display:none!important}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.filters{margin:24px 0}.filter-group{margin:16px 0}.filter-options{display:flex;flex-wrap:wrap;gap:8px}.filter-options button{background:transparent;border:1px solid var(--line);border-radius:4px;padding:7px 12px;color:var(--muted);font-size:14px}.filter-options button:hover,.filter-options button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:var(--panel)}#project-count,.image-note{font-size:13px}.plate img{width:100%;height:100%;object-fit:contain}.project-hero{height:clamp(180px,35vw,290px);border:1px solid var(--line);border-radius:6px}.metadata{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:6px;margin:28px 0}.metadata dt{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);font-weight:700}.metadata dd{margin:4px 0 0;color:var(--ink)}.metadata .wide{grid-column:1/-1}.case-study h2,.gallery-section h2{font-size:27px;margin-top:38px}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}.gallery figure{margin:0}.gallery img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:var(--panel);border:1px solid var(--line);border-radius:4px}.gallery-link{display:block;cursor:zoom-in}.gallery figcaption{font-size:13px;color:var(--muted);margin-top:8px}dialog{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;width:min(94vw,1000px);max-height:94vh;padding:46px 20px 12px}dialog::backdrop{background:#000c}dialog img{display:block;max-width:100%;max-height:70vh;margin:auto;object-fit:contain}.close-lightbox{position:absolute;right:12px;top:8px;background:transparent;border:1px solid var(--line);border-radius:4px;font-size:24px;line-height:1.2;padding:3px 10px}.project-nav{border-top:1px solid var(--line);margin:40px 0 16px;padding:22px 0;display:flex;align-items:flex-start;gap:20px}.project-nav a{max-width:48%}.project-nav small{display:block;color:var(--muted)}.project-nav .next{margin-left:auto;text-align:right}@media(max-width:600px){.metadata{grid-template-columns:1fr;padding:18px}.project-nav a{font-size:14px}.filter-options button{font-size:13px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Compact project-first homepage banner */
+.portfolio-banner{min-height:190px;display:flex;align-items:center;border:1px solid var(--line);border-radius:6px;overflow:hidden;background-color:var(--bg);background-image:linear-gradient(90deg,rgba(16,24,32,.98) 0%,rgba(16,24,32,.94) 43%,rgba(16,24,32,.68) 70%,rgba(16,24,32,.28) 100%),url('../images/hero/kumiko-header.webp');background-size:cover;background-position:center,center 46%;}
+.banner-content{padding:24px 30px;max-width:100%;}
+.banner-content .eyebrow{margin:0 0 8px;}
+.banner-content h1{font-size:clamp(30px,4.5vw,52px);margin:0 0 8px;}
+.banner-tagline{color:var(--ink);font-size:16px;margin:0 0 5px;}
+.banner-location{font-size:13px;color:var(--muted);margin:0;}
+.portfolio-banner + #projects{padding:24px 0 48px;}
+#projects > .eyebrow{margin:0 0 6px;}
+#projects > h2{margin:0 0 14px;font-size:30px;}
+#projects .filters{margin:12px 0 16px;}
+#projects .filter-group{margin:8px 0;display:flex;align-items:baseline;gap:12px;}
+#projects .filter-group > .eyebrow{flex:0 0 88px;margin:0;}
+#projects .filter-options{flex:1;gap:6px;}
+#projects .filter-options button{padding:5px 10px;}
+#project-count{margin:8px 0 0;}
+@media(max-width:600px){.portfolio-banner{min-height:0;background-image:linear-gradient(90deg,rgba(16,24,32,.96),rgba(16,24,32,.78)),url('../images/hero/kumiko-header.webp');}.banner-content{padding:20px;}.banner-tagline{font-size:14px;}.portfolio-banner + #projects{padding-top:22px;}#projects .filter-group{display:block;}#projects .filter-group > .eyebrow{margin:0 0 6px;}#projects > h2{font-size:26px;}}
+
+/* Homepage-only continuous photo background; cards retain solid surfaces. */
+.homepage-content{background-color:var(--bg);background-image:url('../images/hero/kumiko-homepage.webp');background-size:cover;background-position:center top;background-repeat:no-repeat;border-radius:6px;}
+.homepage-content .portfolio-banner{background:rgba(16,24,32,.16);}
+.homepage-content #projects{padding:24px 0 48px;}
+.homepage-content #projects > h2{margin:0 0 18px;}
+@media(max-width:600px){.homepage-content{background-position:center top;}.homepage-content #projects{padding-top:22px;}}
+
+
+/* v0.2.1 visual refinements */
+.portfolio-banner{background-position:right center;}
+.banner-content h1{margin:0 0 10px;}
+.banner-location{font-size:16px;color:var(--ink);margin:0;}
+.homepage-content{background-position:right top;}
+.homepage-content .portfolio-banner{background-image:linear-gradient(90deg,rgba(16,24,32,.94) 0%,rgba(16,24,32,.88) 42%,rgba(16,24,32,.52) 70%,rgba(16,24,32,.12) 100%);background-size:cover;background-position:left top;}
+.content-page-shell{background-color:var(--bg);background-image:linear-gradient(90deg,rgba(16,24,32,.98) 0%,rgba(16,24,32,.94) 42%,rgba(16,24,32,.66) 70%,rgba(16,24,32,.18) 100%),linear-gradient(180deg,transparent 0%,rgba(16,24,32,.18) 100%),url('../images/hero/kumiko-homepage.webp');background-size:cover;background-position:right top;background-repeat:no-repeat;border-radius:6px;min-height:340px;padding:30px 0 36px;}
+.content-page-panel{max-width:780px;margin:0 24px;padding:28px 30px;background:rgba(16,24,32,.28);border:1px solid var(--line);border-radius:6px;backdrop-filter:blur(1px);}
+.content-page-panel h1:first-child{margin-top:0;}
+.main-photo-page a{color:var(--accent);}
+@media(max-width:600px){.portfolio-banner{background-position:72% center;}.homepage-content{background-position:72% top;}.homepage-content .portfolio-banner{background-image:linear-gradient(90deg,rgba(16,24,32,.95),rgba(16,24,32,.74));}.content-page-shell{background-image:linear-gradient(90deg,rgba(16,24,32,.96),rgba(16,24,32,.78)),url('../images/hero/kumiko-homepage.webp');background-position:70% top;padding:20px 0 26px;min-height:0;}.content-page-panel{margin:0 20px;padding:22px 20px;}}
+
+/* v0.3.0 content imagery */
+.card .photo-plate img{object-fit:cover;object-position:center 45%;min-height:0}.card .photo-plate span{z-index:1;background:#101820d9;padding:4px 7px;border-radius:3px;color:#FFE500}.gallery img{height:230px;aspect-ratio:auto;object-fit:contain}.case-study table{width:100%;border-collapse:collapse;font-size:.9rem}.case-study th,.case-study td{padding:9px;border-bottom:1px solid var(--line);text-align:left}.project-hero img{object-fit:contain;min-height:0}.case-study{overflow-wrap:anywhere}
+
+/* v0.3.1 — compact icon cards and image-led personal projects */
+.card .icon-plate{height:126px;background:#14212c;}
+.card .icon-plate img{width:48px;height:48px;object-fit:contain;}
+.card .icon-plate span{font:16px system-ui,sans-serif;top:12px;left:14px;}
+.cardbody{padding:14px 16px 18px;}
+.cardbody .card-context{color:var(--accent);margin:0 0 6px;font-size:15px;}
+.cardbody h3{margin:0;font-size:20px;line-height:1.35;letter-spacing:-.015em;}
+.visual-project .project-hero{height:auto;display:block;background:var(--panel);overflow:hidden;}
+.visual-project .hero-link{display:block;}
+.visual-project .project-hero img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;}
+.visual-project .gallery img{height:280px;}
+.visual-project .case-study h2,.visual-project .gallery-section h2{margin-top:24px;}
+.visual-project .case-study p{margin-bottom:16px;}
+@media(max-width:600px){.visual-project .gallery img{height:260px;}.card .icon-plate{height:112px;}}
+
+/* v0.4.0: compact language control, shared across both languages. */
+.site-links{align-items:center}.site-links .language-switch{display:inline-flex;gap:7px;align-items:center;white-space:nowrap;border-left:1px solid var(--line);padding-left:14px;font-size:13px;font-weight:700}.language-switch a{color:var(--ink)}.language-switch [aria-current=page]{color:var(--accent)}.language-switch [aria-hidden=true]{color:var(--ink);opacity:.65}.language-switch a:hover{color:var(--accent)}
+@media(max-width:600px){.site-links .language-switch{padding-left:8px;gap:5px}}
+
+/* v0.4.2 — explicit full-bleed photo layer; no page-wide fade. */
+.homepage-content {
+  background-image: url('../images/hero/kumiko-homepage.webp');
+  background-blend-mode: normal;
+  opacity: 1;
+  filter: none;
+}
+.homepage-content .portfolio-banner {
+  background-image: linear-gradient(90deg,rgba(16,24,32,.94) 0%,rgba(16,24,32,.88) 42%,rgba(16,24,32,.52) 70%,rgba(16,24,32,.12) 100%);
+}
+@media(max-width:600px){.homepage-content .portfolio-banner{background-image:linear-gradient(90deg,rgba(16,24,32,.95),rgba(16,24,32,.74));}}
+.card .icon-plate {position:relative;isolation:isolate;overflow:hidden;}
+.card .icon-plate > img.card-photo {
+  position:absolute; inset:0; display:block; width:100%; height:100%; max-width:none; max-height:none;
+  object-fit:cover; opacity:1; filter:none; z-index:0;
+}
+.card .icon-plate > .card-number {position:absolute;z-index:2;}
+.card .icon-plate > .card-icon-badge {position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1;display:grid;place-items:center;}
+.card .icon-plate .card-icon-badge > img.card-icon {display:block;width:48px;height:48px;object-fit:contain;}
+.card .icon-plate.has-card-photo > .card-number {display:grid;place-items:center;width:32px;height:32px;top:9px;left:10px;border-radius:50%;background:#14212c;}
+.card .icon-plate.has-card-photo > .card-icon-badge {width:68px;height:68px;border-radius:50%;background:#14212c;}

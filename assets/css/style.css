@@ -63,11 +63,24 @@
 .site-links{align-items:center}.site-links .language-switch{display:inline-flex;gap:7px;align-items:center;white-space:nowrap;border-left:1px solid var(--line);padding-left:14px;font-size:13px;font-weight:700}.language-switch a{color:var(--ink)}.language-switch [aria-current=page]{color:var(--accent)}.language-switch [aria-hidden=true]{color:var(--ink);opacity:.65}.language-switch a:hover{color:var(--accent)}
 @media(max-width:600px){.site-links .language-switch{padding-left:8px;gap:5px}}
 
-/* v0.4.1 — unfiltered homepage photography; hero keeps its own gradient. */
-.card .icon-plate{isolation:isolate;overflow:hidden;}
-.card .icon-plate .card-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;}
-.card .icon-plate .card-number{z-index:2;}
-.card .icon-plate .card-icon-badge{position:relative;z-index:1;display:grid;place-items:center;}
-.card .icon-plate .card-icon{display:block;width:48px;height:48px;object-fit:contain;}
-.card .has-card-photo .card-number{display:grid;place-items:center;width:32px;height:32px;top:9px;left:10px;border-radius:50%;background:#14212c;}
-.card .has-card-photo .card-icon-badge{width:68px;height:68px;border-radius:50%;background:#14212c;}
+/* v0.4.2 — explicit full-bleed photo layer; no page-wide fade. */
+.homepage-content {
+  background-image: url('../images/hero/kumiko-homepage.webp');
+  background-blend-mode: normal;
+  opacity: 1;
+  filter: none;
+}
+.homepage-content .portfolio-banner {
+  background-image: linear-gradient(90deg,rgba(16,24,32,.94) 0%,rgba(16,24,32,.88) 42%,rgba(16,24,32,.52) 70%,rgba(16,24,32,.12) 100%);
+}
+@media(max-width:600px){.homepage-content .portfolio-banner{background-image:linear-gradient(90deg,rgba(16,24,32,.95),rgba(16,24,32,.74));}}
+.card .icon-plate {position:relative;isolation:isolate;overflow:hidden;}
+.card .icon-plate > img.card-photo {
+  position:absolute; inset:0; display:block; width:100%; height:100%; max-width:none; max-height:none;
+  object-fit:cover; opacity:1; filter:none; z-index:0;
+}
+.card .icon-plate > .card-number {position:absolute;z-index:2;}
+.card .icon-plate > .card-icon-badge {position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1;display:grid;place-items:center;}
+.card .icon-plate .card-icon-badge > img.card-icon {display:block;width:48px;height:48px;object-fit:contain;}
+.card .icon-plate.has-card-photo > .card-number {display:grid;place-items:center;width:32px;height:32px;top:9px;left:10px;border-radius:50%;background:#14212c;}
+.card .icon-plate.has-card-photo > .card-icon-badge {width:68px;height:68px;border-radius:50%;background:#14212c;}

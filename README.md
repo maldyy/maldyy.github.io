@@ -1,4 +1,4 @@
-# Engineering & Design Portfolio — v0.4.1
+# Engineering & Design Portfolio — v0.4.2
 
 Bilingual Jekyll portfolio for GitHub Pages. English remains at the existing URLs; Canadian French lives under `/fr/`. The two languages share layouts, assets and the Electric Yellow (#FFE500) accent. Project filters remain disabled.
 
@@ -16,7 +16,7 @@ Extract the ZIP and upload its contents (including underscore-prefixed directori
 ## Language behavior
 EN/FR links open the equivalent page without JavaScript. Navigation remains in the active language. An explicit selection is remembered in local storage when available; a subsequent direct visit to the bare root can reopen French if selected. Explicit deep links, anchors and browser history are not redirected. If storage is unavailable, language URLs still work. Embedded screenshots are unchanged and may contain English.
 
-## v0.4.1 release notes
+## v0.4.2 release notes
 - Removed homepage background gradients outside the banner; banner gradient and other page backgrounds unchanged.
 - Four cards use existing project imagery without overlay or dimming; opaque dark blue circular number and icon badges preserve contrast.
 - Set optional `card_photo` and `card_photo_position` in both project collections to enable additional photo cards. Without `card_photo`, the original icon-only card remains.
@@ -29,3 +29,6 @@ EN/FR links open the equivalent page without JavaScript. Navigation remains in t
 - Downloadable resumes and SEO audit remain deferred.
 
 Static checks completed; GitHub Pages production build and browser checks are pending. French copy should be reviewed by the portfolio owner before final approval.
+
+
+Version 0.4.2: cache-safe stylesheet filename; explicit full-bleed thumbnail positioning and unfaded homepage background. Verify a fresh deployment in both languages.
