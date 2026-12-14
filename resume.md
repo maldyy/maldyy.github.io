@@ -18,6 +18,7 @@ photo_page: true
 
 ## Certifications & professional development
 
-**Six Sigma White Belt** — Aveta Business Institute, September 24, 2015.
+**Six Sigma White Belt** — Aveta Business Institute, September 24, 2015.  
+**Avixa CTS** - 2025.
 
-English and French resume downloads will be added after review for public sharing.
+English and French resume available upon request.
