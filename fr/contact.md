@@ -9,4 +9,4 @@ photo_page: true
 
 # Contact
 
-Vous pouvez me retrouver sur [GitHub](https://github.com/maldyy). Les coordonnées professionnelles seront ajoutées après examen.
+Vous pouvez me retrouver sur [GitHub](https://github.com/maldyy) ou [LinkedIn](www.linkedin.com/in/philip-maldonado-b577868a).
