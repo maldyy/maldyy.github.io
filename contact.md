@@ -9,4 +9,4 @@ photo_page: true
 
 # Contact
 
-Connect with me on [GitHub](https://github.com/maldyy). Professional contact links will be added after review.
+Connect with me on [GitHub](https://github.com/maldyy) or [LinkedIn](www.linkedin.com/in/philip-maldonado-b577868a).
