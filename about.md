@@ -11,8 +11,8 @@ photo_page: true
 
 My background spans mechanical design, manufacturing, audiovisual systems and technical project coordination. I enjoy translating ideas into practical, manufacturable designs and developing the documentation that supports their implementation.
 
-My professional experience includes component redesign, design for manufacturing and assembly, product industrialization, CNC fabrication, equipment modelling and commercial AV systems. Outside work, I explore precision woodworking, product visualization and AI-assisted software development.
+Outside work, I like woodworking, skiing, martial arts, and DIY projects.
 
-This portfolio brings together selected professional, university and personal projects, with an emphasis on individual contributions, design decisions and outcomes.
+This portfolio brings together selected professional, university and personal projects. Take a look!
 
 [Explore selected projects](/#projects)
