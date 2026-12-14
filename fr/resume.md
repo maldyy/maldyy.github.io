@@ -19,7 +19,7 @@ photo_page: true
 ## Certifications et perfectionnement professionnel
 
 **Six Sigma White Belt (ceinture blanche)** — Aveta Business Institute, 24 septembre 2015.  
-**SolidWorks Surface Modelling** - Javelin Tech, 2020.
+**SolidWorks Surface Modelling** - Javelin Tech, 2020.  
 **Avixa CTS** - 2025.
 
 Les CV téléchargeables en français et en anglais sont disponibles sur demande.
